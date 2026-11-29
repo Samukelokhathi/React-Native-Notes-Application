@@ -1,6 +1,7 @@
+
 {
   "expo": {
-    "name": "React-Native-Notes-Application",
+    "name": "NoteSpace",
     "slug": "React-Native-Notes-Application",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -11,6 +12,7 @@
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "package": "com.samukelokhathi.notespace",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -21,15 +23,15 @@
     },
     "web": {
       "output": "server",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/icon.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
+          "backgroundColor": "#15182B",
+          "image": "./assets/images/icon.png",
           "imageWidth": 76
         }
       ],
@@ -40,6 +42,16 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "a8cf0df7-6b00-4c5e-afda-b8fa96aa05da"
+      }
     }
   }
 }
