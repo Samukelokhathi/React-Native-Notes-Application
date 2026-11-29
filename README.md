@@ -377,6 +377,9 @@ NoteSpace uses local storage to manage user information and application data.
 
 - 💻 **GitHub Repository:** [React Native Notes Application](https://github.com/Samukelokhathi/React-Native-Notes-Application)
 - ⚡ **Development Platform:** [Expo](https://expo.dev/)
+- **Scan and install apk**
+- <img width="407" height="497" alt="image" src="https://github.com/user-attachments/assets/83435b77-71cf-4ee4-ba6b-353a6baecd2f" />
+
 ---
 
 <p align="center">
