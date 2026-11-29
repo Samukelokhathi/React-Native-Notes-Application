@@ -1,4 +1,3 @@
-import { Link } from "expo-router";
 import {
   Image,
   Pressable,
@@ -7,6 +6,7 @@ import {
   Text,
   View,
 } from "react-native";
+import { Link } from "expo-router";
 // import landingImg from "../../assets/";
 
 export default function HomeScreen() {
